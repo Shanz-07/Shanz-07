@@ -1,9 +1,9 @@
 Hi, I'm Nouman 👋
 
-🎓 Electronics & Communication Engineering student at Osmania University
-🔧 Interested in Embedded Systems, IoT, and intelligent edge devices
+🎓 ECE student at Osmania University
+🔧 Focused on Embedded Systems, IoT, and Edge Intelligence
 
-I enjoy building hardware–software systems that interact with the real world and solving practical engineering problems.
+I build hardware–software systems that interact with the real world — from microcontrollers to full-stack applications.
 
 ---
 
@@ -11,57 +11,71 @@ I enjoy building hardware–software systems that interact with the real world a
 
 🛣 Road Anomaly Detection System
 
-Edge-based system built using Raspberry Pi 5 for detecting potholes and surface irregularities.
+Edge-based detection system built on Raspberry Pi 5 for identifying potholes and surface irregularities.
 
-Tech Stack:
+Stack:
 🐍 Python • 👁 OpenCV • 🐧 Linux • 📡 Sensor Interfacing • ⚙️ Edge Processing
 
 - Real-time anomaly detection
-- On-device processing
+- On-device computation
 - Hardware–software integration
 
 ---
 
 🏥 HealthGuardAI
 
-A full-stack digital health monitoring and early warning platform.
+A full-stack health monitoring and early warning platform.
 
-Tech Stack:
-📱 Flutter (Dart) • 🌐 Flask • 🗄 MySQL • 📡 MQTT • 🔗 REST APIs
+Stack:
+📱 Flutter • 🌐 Flask • 🗄 MySQL • 📡 MQTT • 🔗 REST APIs
 
 - Community health data collection
 - Backend logging & analytics
-- Mobile-based reporting system
+- Scalable mobile-first architecture
 
 ---
 
-🛠 Technical Stack
+🌡 Bare-Metal Temperature Monitoring System
+
+Low-level firmware built on Raspberry Pi Pico (RP2040) using direct peripheral configuration.
+
+Stack:
+💻 C • ARM Cortex-M0+ • ADC • UART • Register-Level Programming
+
+- Direct register configuration
+- ADC-based temperature acquisition
+- UART serial transmission
+- Bare-metal firmware design
+
+---
+
+🛠 Tech Stack
 
 🧠 Embedded Platforms
 
-STM32 (ARM Cortex) • ESP32 • NodeMCU (ESP8266) • Raspberry Pi 5 • Arduino
+STM32 • ESP32 • NodeMCU • Raspberry Pi 5 • Raspberry Pi Pico • Arduino
 
 🧰 Development Tools
 
 STM32CubeIDE • Keil uVision • Linux
 
-⚙️ Embedded Concepts
+⚙️ Core Concepts
 
-GPIO • Timers • ADC • Peripheral Configuration • Sensor Interfacing •
+GPIO • Timers • ADC • Peripheral Configuration • Interrupt Basics •
 Serial Communication • MQTT • Hardware Debugging • Datasheet Analysis
 
 💻 Software & Backend
 
-C • Python • Dart • Flask • Flutter • MySQL • REST APIs • OpenCV
+C • Python • Dart • Flask • Flutter • MySQL • OpenCV • REST APIs
 
 ---
 
 📚 Currently Learning
 
 - STM32 NUCLEO-F401RE
-- Interrupt-driven design
-- Low-level peripheral control
+- Interrupt-driven system design
+- Deeper ARM Cortex architecture
 
 ---
 
-🔍 Focused on building scalable embedded and edge-intelligent systems that bridge hardware and software.
+🔍 Working toward building scalable embedded and intelligent edge systems that bridge hardware and software.
